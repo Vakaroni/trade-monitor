@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Valós Portfólió Monitor</title>
+    <link rel="stylesheet" href="/static/styles.css?v=dynamic2">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Valós portfólió monitor</p>
+        <h1>Trade Monitor</h1>
+      </div>
+      <div class="toolbar" role="toolbar" aria-label="Dashboard vezérlők">
+        <div class="segmented" aria-label="Irány szerinti szűrő">
+          <button class="filter active" data-filter="ALL">Mind</button>
+          <button class="filter" data-filter="LONG">Long tézis</button>
+          <button class="filter" data-filter="SHORT">Short tézis</button>
+        </div>
+        <button id="refreshBtn" class="icon-button" title="Adatok frissítése" aria-label="Adatok frissítése">↻</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="status-grid" aria-live="polite">
+        <div class="metric">
+          <span>Figyelt papírok</span>
+          <strong id="metricNames">--</strong>
+        </div>
+        <div class="metric">
+          <span>Long kutatási súly</span>
+          <strong id="metricLong">--</strong>
+        </div>
+        <div class="metric">
+          <span>Short kutatási súly</span>
+          <strong id="metricShort">--</strong>
+        </div>
+        <div class="metric">
+          <span>Átlagos jelzés</span>
+          <strong id="metricSignal">--</strong>
+        </div>
+      </section>
+
+      <section class="freshness-strip">
+        <strong>Adatfrissesség</strong>
+        <span>Az oldal automatikusan 5 percenként frissít. Az árfolyam-adat monitorozási célú, Yahoo Finance chart API-ból érkezik, nem brókeri tick-by-tick feed; tőzsdei késleltetés és forrásoldali csúszás előfordulhat. Az 1 hó oszlop visszatekintő, kb. 22 kereskedési napos hozam, nem előrejelzés. A hírek és a dinamikus Yahoo Finance screener-jelöltek 15 perces gyorsítótárral töltődnek.</span>
+      </section>
+
+      <section class="risk-strip">
+        <strong>Kockázati megjegyzés</strong>
+        <span id="riskNote">Betöltés...</span>
+      </section>
+
+      <section class="layout">
+        <div class="table-shell">
+          <div class="table-header">
+            <div>
+              <h2>Figyelőlista</h2>
+              <p id="freshness">Adatok betöltése...</p>
+            </div>
+            <div class="legend">
+              <span><i class="dot long"></i>Long tézis</span>
+              <span><i class="dot short"></i>Short tézis</span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ticker</th>
+                  <th>Tézis</th>
+                  <th>Árfolyam</th>
+                  <th>1 nap</th>
+                  <th title="Visszatekintő, kb. 22 kereskedési napos árfolyamváltozás, nem előrejelzés.">1 hó hozam</th>
+                  <th>Jel</th>
+                  <th>Akció</th>
+                </tr>
+              </thead>
+              <tbody id="watchRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="detail-panel" id="detailPanel">
+          <div class="empty-state">Válassz egy tickert a részletekhez.</div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/static/main.js?v=dynamic2"></script>
+  </body>
+</html>

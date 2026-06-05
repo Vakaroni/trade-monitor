@@ -1,0 +1,255 @@
+{
+  "as_of": "2026-06-05",
+  "base_currency": "USD",
+  "risk_note": "Kutatási figyelőlista, nem hozamígéret és nem végrehajtási utasítás. Valódi tőke előtt ellenőrizd a brókeri elérhetőséget, short esetén a borrow/locate feltételeket, az adózást, a pozícióméretet és a saját kockázati limiteket.",
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "direction": "LONG",
+      "bucket": "A - azonnali kutatási jelölt",
+      "starter_weight_pct": 12.0,
+      "thesis": "Az AI-infrastruktúra kereslete továbbra is kiemelkedő a rekord Q1 FY2027 árbevétel és adatközponti növekedés után. Core AI-kitettségként kezelhető, de nem olcsó, nem diszkontált sztori.",
+      "why_now": "A 2026. májusi gyorsjelentés megerősítette az erős keresletet; a következő kérdés, hogy az árfolyam képes-e a jelentés utáni mozgás után trend felett konszolidálni.",
+      "entry_rule": "Csak konstruktív trendben vizsgálandó: árfolyam a 20 és 50 napos mozgóátlag felett, vagy olyan visszahúzódás után, amely megtartja az 50 napos átlagot.",
+      "exit_rule": "Részleges zárás vagy kilépés, ha az árfolyam negatív AI capex/hírfolyam mellett az 50 napos átlag alá zár, vagy a következő guidance lassuló adatközponti keresletet jelez.",
+      "first_rejection": "Az értékeltség már beárazza az AI szuperciklus nagy részét; egy hyperscaler capex-reset gyorsan multiple-kompressziót okozhat.",
+      "kill_switch": "Két egymást követő hét az 50 napos átlag alatt, romló hír-szentimenttel.",
+      "catalysts": ["AI capex frissítések", "Blackwell/Rubin ellátási kommentár", "következő negyedéves guidance"],
+      "source_refs": ["nvidia_q1_fy2027"]
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "direction": "LONG",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": 9.0,
+      "thesis": "A custom AI gyorsítók és az AI networking bevétele gyorsul, de a piac a legutóbbi jelentést a teljes árbevételi és szoftveres elvárások miatt büntette.",
+      "why_now": "A jelentés utáni eladás mean-reversion lehetőséget teremt, ha az AI revenue visibility újra átveszi a narratívát.",
+      "entry_rule": "Hozzáadás előtt érdemes megvárni a 20 napos átlag visszavételét vagy két erős zárást a jelentés utáni gap után.",
+      "exit_rule": "Kilépés, ha a papír a jelentés utáni gap után újabb alacsonyabb mélypontokat csinál, vagy a menedzsment gyengébb AI bookingokra utal.",
+      "first_rejection": "A szoftver/VMware végrehajtási kockázat és a nagyon magas AI-elvárás ellensúlyozhatja az erős félvezetős adatokat.",
+      "kill_switch": "Zárás a jelentés utáni gap mélypontja alatt, negatív hírpontszámmal.",
+      "catalysts": ["AI semiconductor bookingok", "Q3 árbevételi guidance", "hyperscaler custom silicon kereslet"],
+      "source_refs": ["broadcom_q2_fy2026", "reuters_broadcom_reaction"]
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "direction": "LONG",
+      "bucket": "A - azonnali kutatási jelölt",
+      "starter_weight_pct": 10.0,
+      "thesis": "A HBM és a high-end memória szűk keresztmetszet az AI kiépítésben, ami Micronnak árazási és eredményáttételt adhat.",
+      "why_now": "A fiscal Q3 gyorsjelentés dátuma 2026. június 24., ami közeli katalizátorablakot nyit.",
+      "entry_rule": "Earnings előtt csak pozitív momentum esetén érdemes lépcsőzetes belépést vizsgálni; különben várni kell a jelentésre és a guidance-ra.",
+      "exit_rule": "Jelentés előtt részleges zárás, ha az árfolyam messze a 20 napos átlag fölé fut; kilépés, ha a guidance csalódást okoz HBM árazásban vagy kapacitásban.",
+      "first_rejection": "A memóriapapírok ciklikusak; egy capex- vagy árképzési csalódás gyors szentimentfordulót okozhat.",
+      "kill_switch": "Negatív earnings guidance vagy nagy forgalmú zárás az 50 napos átlag alatt.",
+      "catalysts": ["június 24-i gyorsjelentés", "HBM árazás", "AI szerver memóriahiány"],
+      "source_refs": ["micron_earnings_date", "reuters_micron_profile"]
+    },
+    {
+      "ticker": "DELL",
+      "company": "Dell Technologies",
+      "direction": "LONG",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": 8.0,
+      "thesis": "Az AI szerverkereslet már árbevételben és megemelt éves várakozásokban is látszik, így a Dell közvetlen hardware-beneficiary.",
+      "why_now": "A friss eredmények az FY27 AI server revenue várakozást körülbelül 60 milliárd dollárra emelték.",
+      "entry_rule": "Nem érdemes az első spike-ot üldözni; konszolidáció vagy a jelentés utáni kitörési zóna sikeres visszatesztje után vizsgálandó.",
+      "exit_rule": "Részleges zárás, ha a hírfolyam AI-keresletről margin- vagy supply-chain fájdalomra vált, vagy a 20 napos trend lefordul.",
+      "first_rejection": "A nagy jelentés utáni mozgás előrehozhatja az upside-ot; a szerver gross margin és az alkatrészhiány kritikus.",
+      "kill_switch": "Letörés a 20 és 50 napos átlag alá gyenge hír-szentimenttel.",
+      "catalysts": ["AI szerver order flow", "margin kommentár", "supply chain / árazási frissítések"],
+      "source_refs": ["dell_q1_fy2027", "reuters_dell_reaction"]
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "direction": "LONG",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": 8.0,
+      "thesis": "Az Alphabet AI-infrastruktúrát, saját TPU-gazdaságtant, cloud backlogot és reklám cash-flow-t kombinál; alacsonyabb bétájú AI-beneficiary, mint a tiszta hardware nevek.",
+      "why_now": "A big-tech capex továbbra is az AI supply chain központi hajtóereje, miközben a cloud és az ads üzlet működési támaszt ad.",
+      "entry_rule": "Stabilizáló longként vizsgálandó, ha az árfolyam az 50 napos átlag fölött van, és a hírfolyamot nem szabályozói sokk dominálja.",
+      "exit_rule": "Részleges zárás, ha erősödnek a szabályozói/jogi hírek, vagy lassul a cloud növekedés.",
+      "first_rejection": "A capex-intenzitás és az antitrust kockázat fékezheti a multiple-expanziót.",
+      "kill_switch": "Negatív szabályozói headline és zárás az 50 napos átlag alatt.",
+      "catalysts": ["cloud backlog", "AI termékmonetizáció", "antitrust döntések"],
+      "source_refs": ["big_tech_capex"]
+    },
+    {
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "direction": "SHORT",
+      "bucket": "A - azonnali kutatási jelölt",
+      "starter_weight_pct": -7.0,
+      "thesis": "A friss éves guidance-vágás és az amerikai keresleti gyengeség rövid távú downside-kockázatot teremt, amíg nincs jobb turnaround-bizonyíték.",
+      "why_now": "A 2026. június 4-i guide-down újraárazta a befektetői elvárásokat és after-hours eladást váltott ki.",
+      "entry_rule": "Short csak sikertelen visszapattanásra vagy a jelentés utáni mélypont alatti zárásra vizsgálandó; pánik-gap után megerősítés nélkül nem érdemes indítani.",
+      "exit_rule": "Cover, ha az árfolyam javuló hír-szentimenttel visszaveszi a 20 napos átlagot, vagy a menedzsment hiteles turnaround-bizonyítékot ad.",
+      "first_rejection": "A papír 12 hónapos távon már erősen sérült, ezért a short squeeze és value-buyer bounce valós kockázat.",
+      "kill_switch": "Két zárás a 20 napos átlag fölött a gap-down után.",
+      "catalysts": ["új CEO végrehajtás", "North America comp trend", "tariff/margin kommentár"],
+      "source_refs": ["reuters_lulu_cut", "lulu_q1_call_date"]
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies",
+      "direction": "SHORT",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": -6.0,
+      "thesis": "A növekedés erős, de az értékeltség és az AI-elvárások kockázata sérülékennyé teszi a papírt, ha a momentum elhalványul vagy a software multiple-ök kompresszióba kerülnek.",
+      "why_now": "Az AI-értékeltségi vita aktív; a setup csak akkor javul, ha az árfolyam megerősíti a lefelé mutató momentumot.",
+      "entry_rule": "Erős trendbe vakon nem shortolandó. Csak akkor vizsgálandó, ha az árfolyam negatív hír-szentiment mellett elveszíti a 20 és 50 napos átlagot.",
+      "exit_rule": "Cover új szerződés/guidance upside esetén, vagy ha az árfolyam pozitív hírpontszámmal visszaveszi a 20 napos átlagot.",
+      "first_rejection": "A Palantir továbbra is képes várakozások fölött teljesíteni; katalizátor nélküli high-growth software short fájdalmas lehet.",
+      "kill_switch": "Erős zárás a 20 napos átlag fölött vagy pozitív guidance-revízió.",
+      "catalysts": ["AI software spending", "government/commercial contract flow", "multiple-kompresszió"],
+      "source_refs": ["palantir_10q", "burry_ai_short"]
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "direction": "SHORT",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": -5.0,
+      "thesis": "Az alap EV delivery gyengeség és a lassabb robotaxi ramp nyomást tehet egy olyan papírra, amely még mindig hosszú távú autonomy/robotics elvárásokhoz kötött.",
+      "why_now": "2026 vegyes képet ad: a delivery aggodalmak megmaradtak, miközben több elemző a robotics és hosszú távú opcionális érték felé fordul.",
+      "entry_rule": "Short csak sikertelen rali után, az 50 napos átlag alatt vizsgálandó, ideálisan gyenge delivery/robotaxi bizonyíték mellett.",
+      "exit_rule": "Gyors cover, ha hiteles robotaxi/Optimus mérföldkő érkezik, vagy az árfolyam visszaveszi az 50 napos átlagot.",
+      "first_rejection": "A Tesla extrém headline-vezérelt; upgrade vagy autonomy hír gyors squeeze-t okozhat.",
+      "kill_switch": "Pozitív robotaxi szabályozói/skálázási mérföldkő és zárás az 50 napos átlag fölött.",
+      "catalysts": ["negyedéves deliveries", "robotaxi terjeszkedés", "Optimus production frissítések"],
+      "source_refs": ["reuters_tesla_deliveries", "reuters_tesla_upgrade"]
+    },
+    {
+      "ticker": "LCID",
+      "company": "Lucid Group",
+      "direction": "SHORT",
+      "bucket": "C - szűrőjelzés, csak kis taktikai figyelő",
+      "starter_weight_pct": -3.0,
+      "thesis": "Az EV-skálázás, cash burn és finanszírozási igény emelt downside-kockázatot tart fenn, de a squeeze-kockázat magas.",
+      "why_now": "A friss eredmények inkább folytatódó production/delivery rampet és új finanszírozási támaszt mutatnak, nem tiszta, önfinanszírozó profitabilitást.",
+      "entry_rule": "Csak kis, taktikai short figyelőként kezelhető trendletörésnél; valós short előtt kötelező a borrow/locate ellenőrzés.",
+      "exit_rule": "Cover stratégiai finanszírozási/ügyfélhírre vagy nagy forgalmú fordulóra.",
+      "first_rejection": "A nagyon magas short interest jó hírre heves squeeze-t okozhat.",
+      "kill_switch": "Nagy forgalmú zárás a 20 napos átlag fölött finanszírozási/partnerségi hír után.",
+      "catalysts": ["deliveries", "cash runway", "stratégiai finanszírozás"],
+      "source_refs": ["lucid_q1_2026"]
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "direction": "SHORT",
+      "bucket": "B - figyelőlista / trigger kell",
+      "starter_weight_pct": -4.0,
+      "thesis": "A masszív AI-kereslet és backlog valós, de a capex/adósság-intenzitás és a negatív nettó eredmény érzékennyé teszi a papírt funding-cost és végrehajtási félelmekre.",
+      "why_now": "A Q1 2026 eredmények erős backlogot és árbevételt mutattak, miközben a capex-teher maradt a fő vita.",
+      "entry_rule": "Short csak megerősített alacsonyabb csúcs és 20 napos átlag alatti letörés után vizsgálandó; kerülendő, ha az AI-infra momentum gyorsul.",
+      "exit_rule": "Cover, ha az árfolyam visszaveszi a 20 napos átlagot, vagy NVIDIA/hyperscaler keresleti headline erősíti a bull case-t.",
+      "first_rejection": "A NVIDIA-befektetés és a backlog a számviteli veszteségek ellenére életben tarthatja a narratívát.",
+      "kill_switch": "Pozitív hyperscaler deal és két zárás a 20 napos átlag fölött.",
+      "catalysts": ["backlog konverzió", "capex/adósság finanszírozás", "NVIDIA/hyperscaler partnerségek"],
+      "source_refs": ["coreweave_q1_2026"]
+    }
+  ],
+  "sources": {
+    "nvidia_q1_fy2027": {
+      "label": "NVIDIA Q1 FY2027 eredmények",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx",
+      "publisher": "NVIDIA Investor Relations",
+      "date": "2026-05-20"
+    },
+    "broadcom_q2_fy2026": {
+      "label": "Broadcom Q2 FY2026 eredmények",
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-second-quarter-fiscal-year-2026-financial-results-and-quarterly-dividend-302790698.html",
+      "publisher": "Broadcom / PRNewswire",
+      "date": "2026-06-03"
+    },
+    "reuters_broadcom_reaction": {
+      "label": "Reuters: Broadcom jelentés utáni árfolyamreakció",
+      "url": "https://www.investing.com/news/stock-market-news/broadcom-tumbles-as-revenue-miss-clouds-ai-boom-bets-4725886",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-06-04"
+    },
+    "micron_earnings_date": {
+      "label": "Micron fiscal Q3 gyorsjelentés dátuma",
+      "url": "https://investors.micron.com/news-releases/news-release-details/micron-technology-report-fiscal-third-quarter-results-june-24",
+      "publisher": "Micron Investor Relations",
+      "date": "2026-05-27"
+    },
+    "reuters_micron_profile": {
+      "label": "Reuters: Micron és AI memória-kereslet",
+      "url": "https://www.investing.com/news/stock-market-news/analysishow-a-nudge-from-nvidia-propelled-frugal-micron-into-the-ai-boom-and-a-1-trillion-market-cap-4721776",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-06-02"
+    },
+    "dell_q1_fy2027": {
+      "label": "Dell Q1 FY2027 eredmények",
+      "url": "https://www.dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2026~05~dell-technologies-delivers-first-quarter-fiscal-2027-financial-results.htm",
+      "publisher": "Dell Technologies",
+      "date": "2026-05-28"
+    },
+    "reuters_dell_reaction": {
+      "label": "Reuters: Dell megemeli éves előrejelzését",
+      "url": "https://www.investing.com/news/stock-market-news/dell-raises-annual-forecasts-as-ai-data-center-buildout-fuels-demand-4715373",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-05-28"
+    },
+    "big_tech_capex": {
+      "label": "Big-tech 2026 AI capex összefoglaló",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
+      "publisher": "Tom's Hardware / Financial Times summary",
+      "date": "2026-05"
+    },
+    "reuters_lulu_cut": {
+      "label": "Reuters: Lululemon éves előrejelzés-vágás",
+      "url": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-4727379",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-06-04"
+    },
+    "lulu_q1_call_date": {
+      "label": "Lululemon Q1 FY2026 earnings call dátum",
+      "url": "https://corporate.lululemon.com/media/press-releases/2026/05-21-2026-113023552",
+      "publisher": "Lululemon",
+      "date": "2026-05-21"
+    },
+    "palantir_10q": {
+      "label": "Palantir Q1 2026 10-Q",
+      "url": "https://investors.palantir.com/files/2026%20Q1%20PLTR%2010-Q.pdf",
+      "publisher": "Palantir Investor Relations",
+      "date": "2026-05-06"
+    },
+    "burry_ai_short": {
+      "label": "AI-bubble short positioning riport",
+      "url": "https://www.newsorga.com/article/michael-burry-doubles-ai-bubble-short-nvidia-palantir-soxx-qqq-substack-may-2026",
+      "publisher": "Newsorga",
+      "date": "2026-05"
+    },
+    "reuters_tesla_deliveries": {
+      "label": "Reuters: Tesla delivery gyengeség",
+      "url": "https://www.investing.com/news/stock-market-news/teslas-firstquarter-deliveries-miss-estimates-as-tax-credit-expiry-weighs-4595678",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-04-02"
+    },
+    "reuters_tesla_upgrade": {
+      "label": "Reuters: JPMorgan Tesla-upgrade",
+      "url": "https://za.investing.com/news/stock-market-news/jp-morgan-upgrades-tesla-to-neutral-sees-robotics-driving-longterm-growth-4315658",
+      "publisher": "Reuters via Investing.com",
+      "date": "2026-06-05"
+    },
+    "lucid_q1_2026": {
+      "label": "Lucid Q1 2026 eredmények",
+      "url": "https://ir.lucidmotors.com/node/10851/pdf",
+      "publisher": "Lucid Investor Relations",
+      "date": "2026-05-05"
+    },
+    "coreweave_q1_2026": {
+      "label": "CoreWeave Q1 2026 eredmények",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-First-Quarter-2026-Results/",
+      "publisher": "CoreWeave Investor Relations",
+      "date": "2026-05-07"
+    }
+  }
+}
